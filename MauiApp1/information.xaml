@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.information"
+             Title="information">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="0">
+
+            <!-- INPUT SECTION -->
+            <VerticalStackLayout BackgroundColor="#FFE97F" Padding="40" Spacing="10" HeightRequest="300">
+
+                <Entry x:Name="InputEntry"
+                       Text="1"
+                       Keyboard="Numeric"
+                       HorizontalTextAlignment="Center"
+                       FontSize="70"
+                       
+                       TextColor="Black"
+                       BackgroundColor="Transparent" />
+
+                <Picker x:Name="FromPicker"
+                        Title="Bit"
+                        FontSize="30"
+                        TextColor="Black"
+                        BackgroundColor="Transparent" />
+
+            </VerticalStackLayout>
+
+            <!-- OUTPUT SECTION -->
+            <VerticalStackLayout BackgroundColor="#6ECFF6" Padding="40" Spacing="10" HeightRequest="300">
+
+                <Label x:Name="OutputLabel"
+                       Text="0"
+                       HorizontalTextAlignment="Center"
+                       FontSize="70"
+                       
+                       TextColor="Black" />
+
+                <Picker x:Name="ToPicker"
+                        Title="Byte"
+                        FontSize="18"
+                        TextColor="BLACK"
+                        BackgroundColor="Transparent" />
+
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
